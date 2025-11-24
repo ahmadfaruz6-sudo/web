@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ulang Tahun Zahwa</title>
+
+    <!-- Aesthetic Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Quicksand:wght@300;400;600&display=swap" rel="stylesheet" />
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Quicksand", sans-serif;
+            background: linear-gradient(180deg, #ffd6e8, #ffeaf3);
+            color: #5a134f;
+            text-align: center;
+        }
+
+        .container {
+            padding: 20px;
+            max-width: 450px;
+            margin: auto;
+        }
+
+        .card {
+            background: #ffffffcc;
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            backdrop-filter: blur(6px);
+        }
+
+        h1 {
+            font-size: 26px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 15px;
+            line-height: 1.7;
+            margin-bottom: 14px;
+        }
+
+        .cute-img {
+            width: 130px;
+            height: auto;
+            margin: 10px auto 20px;
+            border-radius: 15px;
+        }
+
+        .footer {
+            margin-top: 20px;
+            font-size: 13px;
+            opacity: 0.7;
+        }
+            /* Animasi fade-in untuk card */
+        .card {
+            animation: fadeIn 1.2s ease forwards;
+            opacity: 0;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Animasi hati lucu melayang */
+        .heart {
+            position: fixed;
+            bottom: -20px;
+            color: #ff7ab8;
+            font-size: 18px;
+            animation: floatUp 4s linear infinite;
+            opacity: 0.8;
+        }
+
+        @keyframes floatUp {
+            0% { transform: translateY(0) scale(1); opacity: 0.9; }
+            100% { transform: translateY(-120vh) scale(1.6); opacity: 0; }
+        }
+</style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+          
+
+            <h1>Selamat Ulang Tahun, Zahwa</h1>
+
+            <p>Hari ini adalah hari ketika dunia diberi anugerah berupa kehadiranmu—dan meskipun aku tidak bisa berada di sampingmu, aku tetap merayakannya dengan penuh syukur.</p>
+            <p>Jarak memang memisahkan raga kita, tetapi tidak pernah sekalipun mampu mengurangi rasa kagumku padamu.</p>
+            <p>Setiap percakapan, setiap tawa kecil, dan setiap momen sederhana yang kita bagi dari kejauhan selalu menjadi pengingat bahwa hubungan ini punya kekuatan yang tidak bisa diukur oleh jarak.</p>
+            <p>Di hari istimewamu ini, aku berdoa agar setiap langkahmu di masa depan dipenuhi cahaya dan kebahagiaan.</p>
+            <p>Semoga kamu menemukan banyak hal baik yang mengejutkanmu sepanjang tahun ini—hal-hal yang membuatmu merasa disayangi dan dihargai.</p>
+            <p>Selamat bertambah usia, Zahwa. Semoga hidupmu semakin indah dan bahagiamu selalu bertambah dari waktu ke waktu.</p>
+
+            <div class="footer">Made with ❤❤❤❤</div>
+        </div>
+    </div>
+    <!-- Hati melayang -->
+    <script>
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.innerText = '❤';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = (3 + Math.random() * 2) + 's';
+            document.body.appendChild(heart);
+
+            setTimeout(() => heart.remove(), 5000);
+        }
+
+        setInterval(createHeart, 600);
+    </script>
+</body>
+</html>
